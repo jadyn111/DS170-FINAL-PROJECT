@@ -89,6 +89,3 @@ The notebook currently uses Google Drive for storing generated evaluation output
 ## Contributors 
 Jemina B. Jaictin 
 Cahleil Jadyn C. Lumapas
-
-- [Insert your names and GitHub usernames]
-
